@@ -111,3 +111,9 @@ The pack is divided into several JSON files that are read by the mod to load the
 	]
 }
 ```
+
+Once you are done you can compress the folder ``assets`` and the ``landofsignals.json`` into a .zip file (Windows: select both files -> right click -> send to -> ZIP compressed folder). The name of the ZIP folder doesn`t matter in principle, but should ideally be the name of your pack.
+
+**You are ready to go :)**
+
+If you want to share your pack feel free to share it on our [Discord](https://discord.gg/ykAqHKYjVM). For this you need the modeler role, just write to MarkenJaden#7787.
