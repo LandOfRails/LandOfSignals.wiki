@@ -1,4 +1,12 @@
-# How to create content packs?
+## How to use conent packs?
+
+If you're here just to learn how to use them, you've come to the right place.
+
+* **Client & Server:** After the first start the folder "landofsignals" is created in the "config" folder. Put your signalpack in there and start the game. The pack will be loaded automatically. Please note that both server and client must have the pack.
+
+***
+
+## How to create content packs?
 
 The first step to create your own content pack is to model your own signal. To do this, read the following information.
 
