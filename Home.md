@@ -4,4 +4,4 @@
 
 
 ***
-Want to add your own signals? Here we have explained how you can create your own content pack.
+Want to add your own signals? [Here](https://github.com/LandOfRails/LandOfSignals/wiki/Content-Packs) we have explained how you can create your own content pack.
