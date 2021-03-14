@@ -76,7 +76,7 @@ The pack is divided into several JSON files that are read by the mod to load the
 	]
 }
 ```
-3. 
+3. Exact settings for the final block that comes into game
 ``` json
 {
 	"id": "example_id_1", Unique ID of the part. This must NOT be changed once set and used and must not contain any uppercase letters.
