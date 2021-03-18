@@ -39,6 +39,7 @@ So, based on the principles of the mod, when modeling you should make sure that 
 Of course, this varies depending on what type of signal it is.
 
 **Texture**
+<br>
 For a light signal, an extra texture must be created for each signal image that the signal should be able to display at the end. Means there is a standard texture e.g. red, which always shows the signal, then another texture in an extra folder which we call e.g. "green" with an extra texture for the same 3D model where the signal shows green.
 <br>
 Later, when adding the signal, the folder names are given where the different states the signal can show are located.
@@ -46,6 +47,26 @@ Later, when adding the signal, the folder names are given where the different st
 So the setup should look something like this:
 <br>
 ![](https://i.imgur.com/LxciHEI.png)
+
+**Attention all MagicaVoxel modelers**
+<br>
+With MagicaVoxel it is not enough to just export the model as OBJ.
+So that the signal can be loaded later in the game and it does not crash, the model must be given a group in the OBJ file.
+
+Open the OBJ file with your favorite text editor (right click -> Open with -> Editor). Directly at the top mostly in line 3 and 4 you will find:
+```
+# group
+o 
+```
+Enter anything after the o with a space in between, I always use all because this group reflects the whole 3D model.
+At the end it should look like this:
+```
+# group
+o all
+```
+![](https://i.imgur.com/zBTH7do.gif)
+
+The file can be saved like this and now also be used for the mod :)
   
 </details>
 
