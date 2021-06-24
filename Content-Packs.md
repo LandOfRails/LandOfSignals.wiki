@@ -47,8 +47,16 @@ Later, when adding the signal, the folder names are given where the different st
 So the setup should look something like this:
 <br>
 ![](https://i.imgur.com/LxciHEI.png)
+<br>
 
-**Attention all MagicaVoxel modelers**
+### Attention all MagicaVoxel modelers
+**How do I texture in MagicaVoxel?**
+<br>
+The texture files in MagicaVoxel consist of only one color palette. Therefore, it is important to assign each lamp on the signal its own texture area on the left. For each change of the color of a lamp, no completely different texture surface is taken, but exactly the one that was assigned at the beginning for the original texture. In the picture you can see well what is meant.
+![](https://i.imgur.com/iKpE9iX.png)
+<br>
+
+**Export**
 <br>
 With MagicaVoxel it is not enough to just export the model as OBJ.
 So that the signal can be loaded later in the game and it does not crash, the model must be given a group in the OBJ file.
