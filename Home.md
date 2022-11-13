@@ -1,7 +1,11 @@
 # Welcome to the LandOfSignals wiki!
 
-**Please note: This wiki is currently still being written and a lot of information is still missing.**
+Here is the list of documentations linked to the version of LandOfSignals:
 
+| Version           | Link                      |
+|-------------------|---------------------------|
+| 1.0.0             | [Documentation][doc1.0.0] |
+| 0.0.6 (and below) | [Documentation][doc0.0.6] |
 
-***
-Want to add your own signals? [Here](https://github.com/LandOfRails/LandOfSignals/wiki/Content-Packs) we have explained how you can create your own content pack.
+[doc1.0.0]: https://github.com/LandOfRails/LandOfSignals/wiki/Documentation-1.0.0
+[doc0.0.6]: https://github.com/LandOfRails/LandOfSignals/wiki/Documentation-0.0.6-(and-below)
