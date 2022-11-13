@@ -1,3 +1,5 @@
+# Content Packs
+
 ## How to use conent packs?
 
 If you're here just to learn how to use them, you've come to the right place.
