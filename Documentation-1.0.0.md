@@ -12,7 +12,8 @@ We have added:
 
 We have changed:
  - Fixed issue with mc versions (>= 1.15.x)
- - Changed Block IDs (They now contain the contentpack ID, blocks convert themselves, click into air with the item to convert it)
+ - Changed Block IDs\
+   (They now contain the contentpack ID, blocks convert themselves, click into air with the item to convert it)
  - Moved stellwand blocks to LandOfSignal signals
  - Moved SO12, Ticketmachine DB/SBB to Deco (Need to be clicked on to change to new block)
  - Deactivated Manipulator Tool (Will be reactivated in one of the next minor versions [~ 1.1.0])
