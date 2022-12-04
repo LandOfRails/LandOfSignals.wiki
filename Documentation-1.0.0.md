@@ -78,6 +78,7 @@ The following types are currently available:
 
 Some signs are writable, the text is currently not being rendered.
 That feature is planned for a future version, which is gonna rely on a new UMC version.
+To find out which signs is writable or not, take a look at each tooltip.
 
 ## Deco
 
@@ -100,6 +101,12 @@ To fix those blocks, just click on them, afterwards they should look like this:
 ![Broken SO12 and ticketmachines after clicking on them](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/block_old_ticket_machines_and_so12_after_click.png)
 
 The signallever is not affected with this change as it will stay as its own block for now.
+
+Important note:
+The hitboxes of the ticketmachines changed from 1x2x1 to 1x1x1.
+This will be changed in the future by adding the possibility of customizing hitboxes.
+
+![Hitbox of the ticketmachines](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/block_ticket_machine_hitbox.png)
 
 ## Removement of the item selectors
 
@@ -145,9 +152,16 @@ To make sure IDs stay unique, they now contain the contentpackId (contentpackId 
 
 ![Image of the new tooltip info](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/item_name_and_tooltip.png)
 
-![Signalitems after update](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/develop/docs/assets/1.0.0/item_old_signalbox_after_update.png)
+Tooltips now display the pack and the blockId.
+
+![Signalitems after update](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/item_old_signal_after_update.png)
+
+Signalitems must be converted by clicking once into the air with each broken signal.
+They will try and fetch the corresponding blockId/itemId.
 
 ![Signalboxitems after update](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/develop/docs/assets/1.0.0/item_old_signalbox_after_update.png)
+
+Signalbox-Items will break as well, but can be refreshed by clicking into the air with each broken box.
 
 # Stellwand
 
