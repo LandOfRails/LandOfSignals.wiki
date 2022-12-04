@@ -109,6 +109,46 @@ All items will be available in each creative tab directly grouped by each conten
 
 ![New signals creative tab](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/creative_inventory_signals.png)
 
+## Fixed issue with mc versions (>= 1.15.x)
+
+If you tried using LandOfSignals 0.0.5 or 0.0.6 with Minecraft 1.15.x or 1.16.x you likely have seen the following issue:
+
+```
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at java.util.Formatter.checkText(Formatter.java:2579) ~[?:1.8.0_51] {}
+-- MOD universalmodcore --
+Details:
+	Mod File: UniversalModCore-1.16.5-forge-1.1.3.jar
+	Failure message: Universal Mod Core (universalmodcore) has failed to load correctly
+		java.util.UnknownFormatConversionException: Conversion = ' '
+	Mod Version: 1.1.3
+	Mod Issue URL: https://github.com/TeamOpenIndustry/UniversalModCore/issues
+	Exception message: java.util.UnknownFormatConversionException: Conversion = ' '
+Stacktrace:
+	at java.util.Formatter.checkText(Formatter.java:2579) ~[?:1.8.0_51] {}
+	at java.util.Formatter.parse(Formatter.java:2565) ~[?:1.8.0_51] {}
+	at java.util.Formatter.format(Formatter.java:2501) ~[?:1.8.0_51] {}
+	at java.util.Formatter.format(Formatter.java:2455) ~[?:1.8.0_51] {}
+	at java.lang.String.format(String.java:2928) ~[?:1.8.0_51] {}
+	at cam72cam.mod.ModCore.info(ModCore.java:358) ~[?:1.1.3] {re:classloading}
+	at cam72cam.mod.gui.Progress$Bar.step(Progress.java:38) ~[?:1.1.3] {re:classloading}
+	at net.landofrails.stellwand.contentpacks.loader.StaticLoader.init(StaticLoader.java:40) ~[?:1.16.5-forge-0.0.5] {re:classloading}
+```
+
+This is fixed with the new version. A wrong code snippet triggered this issue. MC <= 1.14.x could handle the issue, newer versions couldn't.
+
+## Changed Block IDs
+
+To make sure IDs stay unique, they now contain the contentpackId (contentpackId + `:` + blockId).
+
+![Image of the new tooltip info](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/item_name_and_tooltip.png)
+
+![Signalitems after update](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/develop/docs/assets/1.0.0/item_old_signalbox_after_update.png)
+
+![Signalboxitems after update](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/develop/docs/assets/1.0.0/item_old_signalbox_after_update.png)
+
 # Stellwand
 
 ## Deprecated
