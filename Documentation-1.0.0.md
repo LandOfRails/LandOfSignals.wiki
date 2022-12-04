@@ -40,6 +40,7 @@ New signals: Multiple groups containing a signalstate. Textures, OBJs, Rotation,
 Important note: Old contentpacks will be converted to the new system. This is only within the mod and will only be supported until `2.0`.
 
 The contentpacksystem supports the addition of Signals, Signalboxes, Signs and Assets (Deco).
+Whats also possible now, is the addition of custom items for your blocks (OBJ/textures/scaling/etc.).
 
 ## Converting v1 to v2 contenpacks
 
@@ -99,6 +100,14 @@ To fix those blocks, just click on them, afterwards they should look like this:
 ![Broken SO12 and ticketmachines after clicking on them](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/block_old_ticket_machines_and_so12_after_click.png)
 
 The signallever is not affected with this change as it will stay as its own block for now.
+
+## Removement of the item selectors
+
+We had a lot of feedback regarding the menu for the selection of items.
+As one of the improvements, we decided to remove the menu completely.\
+All items will be available in each creative tab directly grouped by each contentpack.
+
+![New signals creative tab](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/creative_inventory_signals.png)
 
 # Stellwand
 
