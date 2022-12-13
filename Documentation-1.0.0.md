@@ -44,7 +44,7 @@ Whats also possible now, is the addition of custom items for your blocks (OBJ/te
 
 ## Converting v1 to v2 contenpacks
 
-**TODO:** Will take some time to make that.
+**TODO:** Will take some time to make that documentation.
 
 # LandOfSignals
 
@@ -78,7 +78,7 @@ The following types are currently available:
 
 Some signs are writable, the text is currently not being rendered.
 That feature is planned for a future version, which is gonna rely on a new UMC version.
-To find out which signs is writable or not, take a look at each tooltip.
+To find out which signs are writable or not, take a look at each tooltip.
 
 ## Deco
 
