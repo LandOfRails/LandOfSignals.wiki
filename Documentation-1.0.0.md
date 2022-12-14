@@ -163,6 +163,29 @@ They will try and fetch the corresponding blockId/itemId.
 
 Signalbox-Items will break as well, but can be refreshed by clicking into the air with each broken box.
 
+## Moved stellwand blocks to LandOfSignal signals
+
+With the 1.0.0 version of LandOfSignals we moved most of the Stellwand Blocks to LandOfSignals-Signals.
+
+![Creative-Tab containing Stellwandblocks](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/creative_inventory_signals.png)
+
+They are fully functional and work with the default signalbox.\
+The magnifying glass is currently missing and will be added in one of the next minor updates (planned for 1.1.0). 
+
+## Deactivated Manipulator Tool (Will be reactivated in one of the next minor versions [~ 1.1.0])
+
+The Manipulator Tool is currently deactivated.\
+Blocks that you already shifted might shift somewhere else after this update.\
+This is due to changes in the rendering logic needed for contentpack v2.
+
+![Image of a shifted signal](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/block_old_shifted_signals_after_update.png)
+
+Red = Blockplacement, Blue = Original shifted position, Yellow = New shifted position 
+
+Non-shifted signals will stay in their positions.
+
+We have planned to improve the GUI of the tool as well, which we'll reactivate in one of the next minor versions (planned for 1.1.0).
+
 # Stellwand
 
 ## Deprecated
