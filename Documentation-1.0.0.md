@@ -9,6 +9,7 @@ We have added:
  - Deco (Can also be added via contentpack)
  - New contentpack-system v2
  - Mapper for contentpack-system v1 (Still works, still should be converted to v2, see more below)
+ - Legacymode (Used for old contentpacks)
 
 We have changed:
  - Removed item selector (items will be available in creative tab)
@@ -108,6 +109,45 @@ This will be changed in the future by adding the possibility of customizing hitb
 
 ![Hitbox of the ticketmachines](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/block_ticket_machine_hitbox.png)
 
+## Legacy mode
+
+![Image of the legacymode GUI](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/gui_legacy_mode.png)
+
+**Current situation**
+
+With the new contentpacksystem we changed the logic for the signals as well.\
+With the previous version, the latest set texture was used to display the signal.\
+Previous set signals are being overridden by the latest one.
+
+Signals coming from a v2 contentpack will function differently.\
+The signals stated in the contentpack have to be ordered by signal priority.\
+The signals will store each signal set by a signalbox and display the one with the highest priority.\
+If that set signal gets deactivated, the next signal with the highest priority will be displayed.\
+If no signal is set, the signal with the lowest priority will be displayed. 
+
+**What is the legacymode and for what do we need it for?**
+
+The new logic makes the assumption that signalstates are already ordered by priority.\
+Older contentpacks may have those signalstates ordered, but some may not.\
+To keep existing and old v1 signals working, we have added the legacymode.
+
+Existing v1 signals: Legacymode ON\
+New v2 signals: Legacymode OFF\
+New v1 signals: Prompt for Legacymode ON or OFF\
+(Existing = Existing block in your world; New = Newly placed block by you after the update)
+
+If **legacymode** is **ON**:\
+Only the latest set signalstate will be displayed.
+Will definitely work.
+
+If **legacymode** is **OFF**:\
+New logic will be used with priorities.
+Will work as intended if signalstates are in correct order.
+
+> **INFO** You can define a default legacymode in your config.
+
+---
+
 ## Removement of the item selectors
 
 We had a lot of feedback regarding the menu for the selection of items.
@@ -190,7 +230,40 @@ We have planned to improve the GUI of the tool as well, which we'll reactivate i
 
 ## Deprecated
 
-Bla bla bla
+Originally "Stellwand" came from the 1.7.10 mod made for our ZnD server.\
+After some time, it was decided to add this to LandOfSignals with UniversalModCore.\
+Due to the difference in logic needed for LandOfSignals (Textures) and Stellwand (OBJ-Groups),\
+it was internally split into two. Different tabs, different renderers, different contentpacksystem and so on.\
+This is bad in many ways. That's why we decided to unify both systems into one.\
+**Important: Old blocks still work for now but need to be replaced with the ones found under "Signals".**
+
+Existing blocks will look like this:
+
+![Image of the old stellwand blocks](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/blocks_deprecated_stellwand.png)
+
+Except of the receiver and the magnifying glass every item/block has been ported to LandOfSignals.
+You find them under the following tabs:
+ - Signals
+   - Signal Diagonal Track [DL, DR, UL, UR]
+   - Dwarfsignal [bottom, top]
+   - Signal HSig [Left, Right]
+   - Signal Straight Track
+   - Signal Straight Unisolated
+   - Streckenblock
+   - Track switch ["Left -> Right, Down", "Left -> Right, Up", "Right -> Left, Down", "Right -> Left, Up"]
+   - 
+   - Signalbox (Stellwand)
+   - Signalbox Microchip (Stellwand)
+   -
+   - Connector
+ - Assets
+   - Block Filler
+   - Straight track
+   - Diagonal track [down - left, down - right, up - left, up - right] 
+
+What happens if I try to place one of the old blocks?
+
+![Warning of deprecated stellwand block](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/message_deprecated_stellwand.png)
 
 # FAQ
 
