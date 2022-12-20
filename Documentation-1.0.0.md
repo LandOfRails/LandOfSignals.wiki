@@ -45,7 +45,7 @@ Whats also possible now, is the addition of custom items for your blocks (OBJ/te
 
 ## Converting v1 to v2 contenpacks
 
-**TODO:** Will take some time to make that documentation.
+**INFO** See down below.
 
 # LandOfSignals
 
@@ -264,6 +264,357 @@ You find them under the following tabs:
 What happens if I try to place one of the old blocks?
 
 ![Warning of deprecated stellwand block](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/message_deprecated_stellwand.png)
+
+# New contentpacksystem v2
+
+## Creating a new contentpack
+
+### Our example pack
+
+Files:\
+`/landofsignals.json`
+
+`/assets/landofsignals/`streckenblock/streckenblock.json\
+`/assets/landofsignals/`streckenblock/streckenblock.obj\
+`/assets/landofsignals/`streckenblock/[Textures, MTL, a.s.o.]
+
+`/assets/landofsignals/`formsignal/formsignal.json\
+`/assets/landofsignals/`formsignal/formsignal.obj\
+`/assets/landofsignals/`formsignal/[Textures, MTL, a.s.o.]
+
+Files and/or paths marked as `code` need to be taken over as is and can't be changed.
+
+### Contentpack base
+
+**landofsignals.json**
+```json
+{
+    "name": "Stellwand: Streckenblock",
+    "packversion": "1.1",
+    "author" : "SeltixSub aka Danielxs01",
+    "addonversion": "2",
+    "content": {
+        "assets/landofsignals/streckenblock/streckenblock.json": "BLOCKSIGNAL",
+        "assets/landofsignals/formsignal/formsignal.json": "BLOCKSIGNAL"
+    }
+}
+```
+
+| Field        | Description                                                                                                                                  |
+|--------------|----------------------------------------------------------------------------------------------------------------------------------------------|
+| name         | The name of your contentpack. Will be used for the IDs saved in each block.<br>Shouldn't be changed later and should be unique.              |
+| packversion  | The version of your contentpack.<br>Can be changed later on.                                                                                 |
+| author       | The author of this contentpack.<br>Can be changed later on.                                                                                  |
+| addonversion | The addonversion used. Should be "2" (latest).<br>Can be changed later on. (Take a look at "Converting v1 to v2 contentpacks")               |
+| content      | The content field is used for registering all your blocks. It contains paths to files with the type afterwards.<br>Can be extended later on. |
+
+content-types:
+- `BLOCKSIGNAL` Signals with different states
+- `BLOCKSIGN` Signs that have one state (text rendering will follow with another version)
+- `BLOCKSIGNALBOX` Signalboxes that have one state (can be connected to signals)
+- `BLOCKDECO` Assets that have one state
+
+### Contentpack signals
+
+```json
+{
+  "id": "streckenblock",
+  "name": "Streckenblock (Off, White, Red)",
+  "rotationSteps": 45,
+  "references": {
+    "contentPackItemRefs": {
+      "defaultItem": {
+        "translation": [
+          0.625,
+          0.125,
+          0
+        ],
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "scaling": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      }
+    },
+    "contentPackBlockRefs": {
+      "defaultBlock": {
+        "translation": [
+          0.5,
+          0,
+          0.5
+        ],
+        "rotation": [
+          0,
+          180,
+          0
+        ],
+        "scaling": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "base": {
+    "streckenblock/streckenblock.obj": [
+      {
+        "textures": [],
+        "obj_groups": [
+          "generalCube"
+        ],
+        "itemRefs": {
+          "DEFAULT": "defaultItem"
+        },
+        "blockRef": "defaultBlock"
+      }
+    ]
+  },
+  "signals": {
+    "group_top_left": {
+      "groupName": "Top left lamp",
+      "states": {
+        "off": {
+          "signalName": "Off",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "topLeftBlack"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "white": {
+          "signalName": "White",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "topLeftWhite"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "red": {
+          "signalName": "Red",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "topLeftRed"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "group_top_right": {
+      "groupName": "Top right lamp",
+      "states": {
+        "off": {
+          "signalName": "Off",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "topRightBlack"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "white": {
+          "signalName": "White",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "topRightWhite"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "red": {
+          "signalName": "Red",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "topRightRed"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "group_bottom_left": {
+      "groupName": "Bottom left lamp",
+      "states": {
+        "off": {
+          "signalName": "Off",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "bottomLeftBlack"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "white": {
+          "signalName": "White",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "bottomLeftWhite"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "red": {
+          "signalName": "Red",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "bottomLeftRed"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "group_bottom_right": {
+      "groupName": "Bottom right lamp",
+      "states": {
+        "off": {
+          "signalName": "Off",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "bottomRightBlack"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "white": {
+          "signalName": "White",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "bottomRightWhite"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        },
+        "red": {
+          "signalName": "Red",
+          "models": {
+            "streckenblock/streckenblock.obj": [
+              {
+                "textures": [],
+                "obj_groups": [
+                  "bottomRightRed"
+                ],
+                "itemRefs": {
+                  "DEFAULT": "defaultItem"
+                },
+                "blockRef": "defaultBlock"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+### Contentpack signs
+
+**TODO:** Will take some time to make that documentation.
+
+### Contentpack signalboxes and deco
+
+**TODO:** Will take some time to make that documentation.
+
+## Converting v1 to v2 contenpacks
+
+**TODO:** Will take some time to make that documentation.
 
 # FAQ
 
