@@ -366,7 +366,7 @@ content-types:
 }
 ```
 
-### General fields
+#### General fields
 | Field         | Default | Description                                                                                                                                                     |
 |---------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | id            | -       | The ID of the block.<br>Shouldn't be changed later and should be unique.                                                                                        |
@@ -375,13 +375,13 @@ content-types:
 | references    | -       | The references contain values that can be linked via the name.<br>More informations below.                                                                      |
 | base          | -       | The base contains all OBJs used for rendering including textures, obj-groups and so on.<br>Can be used for all contentpack entries, it will always be rendered. |
 
-### Base field
+#### Base field
 
 | Field | Default | Description                                                                                  |
 |-------|---------|----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
 
-### OBJ field
+#### OBJ fields
 
 | Field      | Default | Description                                                                                                            |
 |------------|---------|------------------------------------------------------------------------------------------------------------------------|
@@ -404,7 +404,6 @@ If you added `"obj_groups": ["white"]`, the renderer would render the group "whi
 ### Contentpack signs
 
 **TODO:** Will take some time to make that documentation.
-
 
 ### Contentpack signals
 
@@ -695,6 +694,8 @@ If you added `"obj_groups": ["white"]`, the renderer would render the group "whi
   }
 }
 ```
+
+**TODO:** Will take some time to make that documentation.
 
 ## Converting v1 to v2 contenpacks
 
