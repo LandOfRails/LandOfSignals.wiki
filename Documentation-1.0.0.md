@@ -367,13 +367,13 @@ content-types:
 ```
 
 ### General fields
-| Field         | Default | Description                                                                                                                                         |
-|---------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| id            | -       | The ID of the block.<br>Shouldn't be changed later and should be unique.                                                                            |
-| name          | -       | The name of the block<br>Can be changed later on.                                                                                                   |
-| rotationSteps | 10      | The steps in which the block can be rotated.<br>Optional. Allowed values: 10 - 90                                                                   |
-| references    | -       | The references contain values that can be linked via the name.<br>More informations below.                                                          |
-| base          | -       | The base contains all OBJs used for rendering including textures, obj-groups and so on.<br>Can be used for all entries, it will always be rendered. |
+| Field         | Default | Description                                                                                                                                                     |
+|---------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id            | -       | The ID of the block.<br>Shouldn't be changed later and should be unique.                                                                                        |
+| name          | -       | The name of the block<br>Can be changed later on.                                                                                                               |
+| rotationSteps | 10      | The steps in which the block can be rotated.<br>Optional. Allowed values: 10 - 90                                                                               |
+| references    | -       | The references contain values that can be linked via the name.<br>More informations below.                                                                      |
+| base          | -       | The base contains all OBJs used for rendering including textures, obj-groups and so on.<br>Can be used for all contentpack entries, it will always be rendered. |
 
 ### Base field
 
@@ -397,9 +397,9 @@ item-types:
 
  Will be extended with a future version. (Needs new UMC version as well)
 
-obj_groups will filter for groups that start with the same name.\
-For example you have the following groups: "white", "white1", "yellow", "red".
-If you added `"objgroups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
+**obj_groups** will filter for groups that start with the same name.\
+For example you have the following groups: "white", "white1", "yellow", "red".\
+If you added `"obj_groups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
 
 ### Contentpack signs
 
