@@ -403,7 +403,98 @@ If you added `"obj_groups": ["white"]`, the renderer would render the group "whi
 
 ### Contentpack signs
 
-**TODO:** Will take some time to make that documentation.
+```json
+{
+  "id": "my-sign",
+  "name": "My Sign",
+  "rotationSteps": 90,
+  "writeable": true,
+  "base": {
+    "mysign/mysign.obj": [
+      {
+        "textures": [
+          "text_de"
+        ],
+        "obj_groups": [],
+        "item": {
+          "DEFAULT": {
+            "translation": [
+              0.5,
+              0,
+              0.5
+            ],
+            "rotation": [
+              0,
+              90,
+              0
+            ],
+            "scaling": []
+          }
+        },
+        "block": {
+          "translation": [
+            0.5,
+            0,
+            0.5
+          ],
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "scaling": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+}
+```
+
+#### General fields
+| Field         | Default | Description                                                                                                                                                     |
+|---------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id            | -       | The ID of the block.<br>Shouldn't be changed later and should be unique.                                                                                        |
+| name          | -       | The name of the block<br>Can be changed later on.                                                                                                               |
+| rotationSteps | 10      | The steps in which the block can be rotated.<br>Optional. Allowed values: 10 - 90                                                                               |
+| writeable     | false   | The writable attribute determines if you can write onto that sign.<br>Optional. Allowed values: `true`, `false`                                                 |
+| references    | -       | The references contain values that can be linked via the name.<br>More informations below.                                                                      |
+| base          | -       | The base contains all OBJs used for rendering including textures, obj-groups and so on.<br>Can be used for all contentpack entries, it will always be rendered. |
+
+`writable` currently activates the GUI for entering and saving a text.
+There is no validation nor rendering of the text.
+This will be added in the future with the new UMC version.
+This feature may change in the future as well. (According to the functions available)
+
+#### Base field
+
+| Field | Default | Description                                                                                  |
+|-------|---------|----------------------------------------------------------------------------------------------|
+| "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
+
+#### OBJ fields
+
+| Field      | Default | Description                                                                                                            |
+|------------|---------|------------------------------------------------------------------------------------------------------------------------|
+| textures   | -       | The textures wanted for the OBJ.<br>If empty, MTL textures will be used.                                               |
+| obj_groups | -       | The groups wanted for the OBJ.<br>If empty, all groups will be used. Will filter for values that start with the name.  |
+| item       | -       | The item field contains rendering properties for the various item-types.<br>Can be replaced with "itemRefs".           |
+| block      | -       | The block field contains rendering properties for the block.<br>Can be replaced with "blockRef".                       |
+| itemRefs   | -       | The itemRefs contain item-types and reference-names.<br>Optional. Replaces "item".                                     |
+| blockRef   | -       | The blockRef contains the reference-name.<br>Optional. Replaces "block".                                               |
+
+item-types:
+ - `DEFAULT` Used for all item-types. (In-Hand, Inventory, Dropped Item, a.s.o.)
+
+ Will be extended with a future version. (Needs new UMC version as well)
+
+**obj_groups** will filter for groups that start with the same name.\
+For example you have the following groups: "white", "white1", "yellow", "red".\
+If you added `"obj_groups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
+
 
 ### Contentpack signals
 
