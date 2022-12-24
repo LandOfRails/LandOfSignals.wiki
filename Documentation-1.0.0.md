@@ -715,7 +715,7 @@ Signals: off (Name: "Off"), white (Name: "White"), red (Name: "Red")
 }
 ```
 
-##### <p style="font-size: 20pt">General fields</p>
+##### General fields
 | Field         | Default | Description                                                                                                                                                     |
 |---------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | id            | -       | The ID of the block.<br>Shouldn't be changed later and should be unique.                                                                                        |
@@ -730,7 +730,7 @@ A group can be a single lamp or connected lamps.
 If your signal contains lamps that can be switched independetly, they can be seperated into different groups.
 There needs to be atleast one group!
 
-##### <p style="font-size: 20pt">Base field</p>
+##### Base field
 
 | Field | Default | Description                                                                                  |
 |-------|---------|----------------------------------------------------------------------------------------------|
@@ -739,13 +739,13 @@ There needs to be atleast one group!
 OBJ fields can be found under "Model field"
 "Model field" equals "Base field"
 
-##### <p style="font-size: 20pt">Signals field</p>
+##### Signals field
 
 | Field      | Default | Description                                                                                                              |
 |------------|---------|--------------------------------------------------------------------------------------------------------------------------|
 | "Group ID" | -       | The group ID contains the group itself. It needs to be unique and will be used internally.<br>Can't be changed later on. |
 
-##### <p style="font-size: 20pt">Group field</p>
+##### Group field
 
 | Field     | Default | Description                                                                                                              |
 |-----------|---------|--------------------------------------------------------------------------------------------------------------------------|
@@ -753,26 +753,26 @@ OBJ fields can be found under "Model field"
 | states    | -       | The states the group can have. (On, Off or Black, White, Yellow, Red for example.)<br>Can be extended later on.          |
 
 
-##### <p style="font-size: 20pt">States field</p>
+##### States field
 
 | Field      | Default | Description                                                                                                              |
 |------------|---------|--------------------------------------------------------------------------------------------------------------------------|
 | "State ID" | -       | The state ID contains the state itself. It needs to be unique and will be used internally.<br>Can't be changed later on. |
 
-##### <p style="font-size: 20pt">State field</p>
+##### State field
 
 | Field      | Default | Description                                                       |
 |------------|---------|-------------------------------------------------------------------|
 | signalName | -       | The signalName will be displayed.<br>Can be changed later on.     |
 | models     | -       | The OBJ models that will be rendered.<br>Can be changed later on. |
 
-##### <p style="font-size: 20pt">Model field</p>
+##### Model field
 
 | Field | Default | Description                                                                                   |
 |-------|---------|-----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The state field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
 
-##### <p style="font-size: 20pt">OBJ fields</p>
+##### OBJ fields
 
 | Field      | Default | Description                                                                                                            |
 |------------|---------|------------------------------------------------------------------------------------------------------------------------|
