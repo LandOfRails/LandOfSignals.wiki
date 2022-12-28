@@ -759,6 +759,8 @@ OBJ fields can be found under "Model field"
 |------------|---------|--------------------------------------------------------------------------------------------------------------------------|
 | "State ID" | -       | The state ID contains the state itself. It needs to be unique and will be used internally.<br>Can't be changed later on. |
 
+**Important** States are displayed by *priority*. Sort them in your contentpack by least important (off?) to most important (red?).
+
 ##### State field
 
 | Field      | Default | Description                                                       |
@@ -978,6 +980,8 @@ OBJ fields can be found under "Model field"
 |------------|---------|--------------------------------------------------------------------------------------------------------------------------|
 | "State ID" | -       | The state ID contains the state itself. It needs to be unique and will be used internally.<br>Can't be changed later on. |
 
+**Important** States are displayed by *priority*. Sort them in your contentpack by least important (off?) to most important (red?).
+
 ##### State field
 
 | Field      | Default | Description                                                       |
@@ -1011,10 +1015,10 @@ item-types:
 For example you have the following groups: "white", "white1", "yellow", "red".\
 If you added `"obj_groups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
 
-#### Signal 3 (multiple groups, no references)
+#### Signal 3 (multiple groups, with references)
 
 This will be a moderate signal.
-Containing no references but multiple groups.
+Containing multiple groups and references.
 
 ```json
 {
@@ -1304,7 +1308,101 @@ Containing no references but multiple groups.
 }
 ```
 
-**TODO:** Will take some time to make that documentation.
+##### General fields
+| Field         | Default | Description                                                                                                                                                     |
+|---------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id            | -       | The ID of the block.<br>Shouldn't be changed later and should be unique.                                                                                        |
+| name          | -       | The name of the block<br>Can be changed later on.                                                                                                               |
+| rotationSteps | 10      | The steps in which the block can be rotated.<br>Optional. Allowed values: 10 - 90                                                                               |
+| references    | -       | The references contain values that can be linked via the name.<br>More informations below.                                                                      |
+| base          | -       | The base contains all OBJs used for rendering including textures, obj-groups and so on.<br>Can be used for all contentpack entries, it will always be rendered. |
+| signals       | -       | The signals field contains all groups (This can be a single lamp or a constellation of signals that need to be switched together).<br>Can be extended later on. |
+
+`signals` contains group-ids and the group itself.
+A group can be a single lamp or connected lamps.
+If your signal contains lamps that can be switched independetly, they can be seperated into different groups.
+There needs to be atleast one group!
+
+##### References field
+
+| Field                  | Default | Description                                                                                     |
+|------------------------|---------|-------------------------------------------------------------------------------------------------|
+| translationRefs        | -       | Contains translations and their referencenames.<br>Optional. Arrays of 3 decimals.              |
+| rotationRefs           | -       | Contains rotations and their referencenames.<br>Optional. Arrays of 3 decimals.                 |
+| scalingRefs            | -       | Contains scalings and their referencenames.<br>Optional. Arrays of 3 decimals.                  |
+| textureRefs            | -       | Contains texture references and their referencenames.<br>Optional. Arrays with text/strings.    |
+| obj_groupRefs          | -       | Contains OBJ groups and their referencenames.<br>Optional. Arrays with text/strings.            |
+| contentPackItemRefs    | -       | Contains rendering properties for the various item-types and their referencenames.<br>Optional. |
+| contentPackBlockRefs   | -       | Contains rendering properties for the blocks and their referencenames.<br>Optional.             |
+
+item-types:
+ - `DEFAULT` Used for all item-types. (In-Hand, Inventory, Dropped Item, a.s.o.)
+
+ Will be extended with a future version. (Needs new UMC version as well)
+
+##### Base field
+
+| Field | Default | Description                                                                                  |
+|-------|---------|----------------------------------------------------------------------------------------------|
+| "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
+
+OBJ fields can be found under "Model field"
+"Model field" equals "Base field"
+
+##### Signals field
+
+| Field      | Default | Description                                                                                                              |
+|------------|---------|--------------------------------------------------------------------------------------------------------------------------|
+| "Group ID" | -       | The group ID contains the group itself. It needs to be unique and will be used internally.<br>Can't be changed later on. |
+
+##### Group field
+
+| Field     | Default | Description                                                                                                              |
+|-----------|---------|--------------------------------------------------------------------------------------------------------------------------|
+| groupName | -       | The groupName will be displayed in the signalbox on the button to switch through the groups.<br>Can be changed later on. |
+| states    | -       | The states the group can have. (On, Off or Black, White, Yellow, Red for example.)<br>Can be extended later on.          |
+
+
+##### States field
+
+| Field      | Default | Description                                                                                                              |
+|------------|---------|--------------------------------------------------------------------------------------------------------------------------|
+| "State ID" | -       | The state ID contains the state itself. It needs to be unique and will be used internally.<br>Can't be changed later on. |
+
+**Important** States are displayed by *priority*. Sort them in your contentpack by least important (off?) to most important (red?).
+
+##### State field
+
+| Field      | Default | Description                                                       |
+|------------|---------|-------------------------------------------------------------------|
+| signalName | -       | The signalName will be displayed.<br>Can be changed later on.     |
+| models     | -       | The OBJ models that will be rendered.<br>Can be changed later on. |
+
+##### Model field
+
+| Field | Default | Description                                                                                   |
+|-------|---------|-----------------------------------------------------------------------------------------------|
+| "OBJ" | -       | The state field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
+
+##### OBJ fields
+
+| Field      | Default | Description                                                                                                            |
+|------------|---------|------------------------------------------------------------------------------------------------------------------------|
+| textures   | -       | The textures wanted for the OBJ.<br>If empty, MTL textures will be used.                                               |
+| obj_groups | -       | The groups wanted for the OBJ.<br>If empty, all groups will be used. Will filter for values that start with the name.  |
+| item       | -       | The item field contains rendering properties for the various item-types.<br>Can be replaced with "itemRefs".           |
+| block      | -       | The block field contains rendering properties for the block.<br>Can be replaced with "blockRef".                       |
+| itemRefs   | -       | The itemRefs contain item-types and reference-names.<br>Optional. Replaces "item".                                     |
+| blockRef   | -       | The blockRef contains the reference-name.<br>Optional. Replaces "block".                                               |
+
+item-types:
+ - `DEFAULT` Used for all item-types. (In-Hand, Inventory, Dropped Item, a.s.o.)
+
+ Will be extended with a future version. (Needs new UMC version as well)
+
+**obj_groups** will filter for groups that start with the same name.\
+For example you have the following groups: "white", "white1", "yellow", "red".\
+If you added `"obj_groups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
 
 ## Converting v1 to v2 contenpacks
 
