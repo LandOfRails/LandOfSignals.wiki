@@ -1404,9 +1404,55 @@ item-types:
 For example you have the following groups: "white", "white1", "yellow", "red".\
 If you added `"obj_groups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
 
-## Converting v1 to v2 contenpacks
+## Converting v1 to v2 contentpacks
 
-**TODO:** Will take some time to make that documentation.
+This part of the documentation is about how to convert your contentpack to v2.
+
+### landofsignals.json
+
+**Old**
+```json
+{
+	"name": "My contentpack",
+	"packversion": "1.0.0",
+	"author": "MarkenJaden",
+	"signals": [
+	    "assets/landofsignals/mycontentpack/mysignal/mysignal.json",
+        "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json"
+	]
+}
+```
+
+**New**
+```json
+{
+    "name": "My contentpack",
+    "packversion": "1.0.0",
+    "author" : "MarkenJaden",
+    "addonversion": "2",
+    "content": {
+        "assets/landofsignals/mycontentpack/mysignal/mysignal.json": "BLOCKSIGNAL"
+    },
+    "contentpackset": {
+        "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json"
+    }
+}
+```
+
+Its important that the new "addonversion" is stated.\
+Your signals (even if its a signal with only one state) need to be extended with "BLOCKSIGNAL".\
+Be aware that "content" now moved from being a list (`[]`) to a map (`{}`).\
+You dont have to increase your version, but it would be appropriate to do so.
+
+### Contentsets
+
+**TODO** Write the documentation for contentsets
+
+### Signals
+
+**TODO** Write the documentation for signals
+
+Important. Dont forget the entries with `null` states.
 
 # FAQ
 
