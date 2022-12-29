@@ -1412,13 +1412,14 @@ This part of the documentation is about how to convert your contentpack to v2.
 
 **Old**
 ```json
+```json
 {
 	"name": "My contentpack",
 	"packversion": "1.0.0",
 	"author": "MarkenJaden",
 	"signals": [
 	    "assets/landofsignals/mycontentpack/mysignal/mysignal.json",
-        "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json"
+            "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json"
 	]
 }
 ```
