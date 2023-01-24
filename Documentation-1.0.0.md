@@ -8,7 +8,7 @@ We have added:
  - Signs (Can be added via contentpack)
  - Deco (Can also be added via contentpack)
  - New contentpack-system v2
- - Mapper for contentpack-system v1 (Still works, still should be converted to v2, see more below)
+ - Mapper for contentpack-system v1 (Still supported for now)
  - Legacymode (Used for old contentpacks)
 
 We have changed:
