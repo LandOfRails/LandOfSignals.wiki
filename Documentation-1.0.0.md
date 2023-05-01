@@ -9,7 +9,7 @@ We have added:
  - Deco (Can also be added via contentpack)
  - New contentpack-system v2
  - Mapper for contentpack-system v1 (Still supported for now)
- - Legacymode (Used for old contentpacks)
+ - Signal prioritization
 
 We have changed:
  - Removed item selector (items will be available in creative tab)
@@ -109,9 +109,9 @@ This will be changed in the future by adding the possibility of customizing hitb
 
 ![Hitbox of the ticketmachines](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/block_ticket_machine_hitbox.png)
 
-## Legacy mode
+## Signal prioritization
 
-![Image of the legacymode GUI](https://github.com/LandOfRails/LandOfSignals/raw/develop/docs/assets/1.0.0/gui_legacy_mode.png)
+![Image of the signal prioritization GUI](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/feature/issue-69-100-bugfixing-testing-and-documentation/docs/assets/1.0.0/signal_prioritization.png)
 
 **Current situation**
 
@@ -120,31 +120,32 @@ With the previous version, the latest set texture was used to display the signal
 Previous set signals are being overridden by the latest one.
 
 Signals coming from a v2 contentpack will function differently.\
-The signals stated in the contentpack have to be ordered by signal priority.\
+The signals stated in the contentpack should be ordered by signal priority.\
 The signals will store each signal set by a signalbox and display the one with the highest priority.\
 If that set signal gets deactivated, the next signal with the highest priority will be displayed.\
 If no signal is set, the signal with the lowest priority will be displayed. 
 
-**What is the legacymode and for what do we need it for?**
+**What is signal prioritization and for what do we need it?**
 
-The new logic makes the assumption that signalstates are already ordered by priority.\
-Older contentpacks may have those signalstates ordered, but some may not.\
-To keep existing and old v1 signals working, we have added the legacymode.
+The new logic makes it possible to rearrange the signal priority.\
+This can be done for signals from **v1** and **v2** contentpacks.\
+This can/has to be done for each signal.
 
-Existing v1 signals: Legacymode ON\
-New v2 signals: Legacymode OFF\
-New v1 signals: Prompt for Legacymode ON or OFF\
-(Existing = Existing block in your world; New = Newly placed block by you after the update)
+**Usage**
 
-If **legacymode** is **ON**:\
-Only the latest set signalstate will be displayed.
-Will definitely work.
+![Image of the signal prioritization GUI with scrollable index](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/feature/issue-69-100-bugfixing-testing-and-documentation/docs/assets/1.0.0/signal_prioritization_large_index.png)
 
-If **legacymode** is **OFF**:\
-New logic will be used with priorities.
-Will work as intended if signalstates are in correct order.
+Usage is quite simple:
 
-> **INFO** You can define a default legacymode in your config.
+After clicking on the wanted signal, the above GUI will open itself.\
+On the top, there is a button labelled "Group: ...". This will show you the current group you've selected and lets you cycle through them. If you signal only has one group, it will show "Group: -" and be disabled.\
+Below that, there will be 3 columns of buttons.\
+On the left, there is "^" which will move the signal-state one up. This will move the signal-state above one row down. If the signal is already at the top, it will be disabled.\
+In the middle, is the index and the name of the signal-state. Clicking on it will select it and display it on the right-hand side.\
+On the right, there is "v" which will move the signal-state one down. This will move the signal-state below one row up. If the signal is already at the bottom, it will be disabled.\
+The button on the buttom labelled "Index: ..." shows the index of the signal-states. This has to be used if the signal has more than 6 states. Moving it left and right will change the index (left is the top, right is the bottom). This will be disabled if there is less than 7 states.
+
+Once you change the priority of a state, it will be saved. After closing the GUI the signal should refresh the priority and display another state if needed.
 
 ---
 
