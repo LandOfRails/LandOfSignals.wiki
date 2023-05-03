@@ -1414,42 +1414,108 @@ This part of the documentation is about how to convert your contentpack to v2.
 **Old**
 ```json
 {
-    "name": "My contentpack",
-    "packversion": "1.0.0",
-    "author": "MarkenJaden",
-    "signals": [
-        "assets/landofsignals/mycontentpack/mysignal/mysignal.json",
-        "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json"
-    ]
+  "name": "My contentpack",
+  "packversion": "1.0.0",
+  "author": "MarkenJaden",
+  "signals": [
+    "assets/landofsignals/mycontentpack/mysignal/mysignal.json",
+    "assets/landofsignals/mycontentpack/mysignal2/mysignal2.json",
+    "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json",
+    "assets/landofsignals/mycontentpack/mycontentset2/mycontentset2.json"
+  ]
 }
 ```
 
 **New**
 ```json
 {
-    "name": "My contentpack",
-    "packversion": "1.0.0",
-    "author" : "MarkenJaden",
-    "addonversion": "2",
-    "content": {
-        "assets/landofsignals/mycontentpack/mysignal/mysignal.json": "BLOCKSIGNAL"
-    },
-    "contentpackset": {
-        "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json"
-    }
+  "name": "My contentpack",
+  "packversion": "1.0.0",
+  "author" : "MarkenJaden",
+  "addonversion": "2",
+  "content": {
+    "assets/landofsignals/mycontentpack/mysignal/mysignal.json": "BLOCKSIGNAL",
+    "assets/landofsignals/mycontentpack/mysignal2/mysignal2.json": "BLOCKSIGNAL"
+  },
+  "contentpackset": [
+    "assets/landofsignals/mycontentpack/mycontentset/mycontentset.json",
+    "assets/landofsignals/mycontentpack/mycontentset2/mycontentset2.json"
+  ]
 }
 ```
 
 Its important that the new "addonversion" is stated.\
 Your signals (even if its a signal with only one state) need to be extended with "BLOCKSIGNAL".\
-Be aware that "content" now moved from being a list (`[]`) to a map (`{}`).\
+Be aware that "content" (previously "signals") now moved from being a list (`[]`) to a map (`{}`).\
 You dont have to increase your version, but it would be appropriate to do so.
 
 ### Contentsets
 
-**TODO** Write the documentation for contentsets
+**Old**
+
+```json
+{
+  "name": "My content set",
+  "signalparts": [
+    "assets/landofsignals/mycontentpack/mysignal3/mysignal3.json",
+    "assets/landofsignals/mycontentpack/mysignal4/mysignal4.json"
+  ]
+}
+```
+
+**New**
+
+```json
+{
+  "name": "My content set",
+  "content": {
+    "assets/landofsignals/mycontentpack/mysignal3/mysignal3.json": "BLOCKSIGNAL",
+    "assets/landofsignals/mycontentpack/mysignal4/mysignal4.json": "BLOCKSIGNAL"
+  }
+}
+```
+
+Your signals (even if its a signal with only one state) need to be extended with "BLOCKSIGNAL".\
+Be aware that "content" (previously "signalparts") now moved from being a list (`[]`) to a map (`{}`).\
 
 ### Signals
+
+**Old**
+
+```json
+{
+  "id": "mysignal",
+  "name": "My Signal",
+  "model": "mycontentpack/mysignal/mysignal.obj",
+  "translation": [
+    0.77,
+    -1.2,
+    0.77
+  ],
+  "itemTranslation": [
+    0.5,
+    -1.0,
+    0.0
+  ],
+  "scaling": [
+    0.63,
+    0.63,
+    0.63
+  ],
+  "states": [
+    "off",
+    "red"
+  ]
+}
+```
+
+**New**
+
+```json
+{
+
+}
+```
 
 **TODO** Write the documentation for signals
 
