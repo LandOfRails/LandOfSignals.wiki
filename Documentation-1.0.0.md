@@ -504,7 +504,64 @@ If you added `"obj_groups": ["white"]`, the renderer would render the group "whi
 
 ### Contentpack signals (BLOCKSIGNAL)
 
-TODO fill
+**Pedestrian light**
+
+This is like before with v1 with a little more options available now
+
+Signals: green, red
+
+```json
+{
+  "id": "pedestrian-light",
+  "name": "Pedestrian light (green/red)",
+  "model": "pedestrianlight/pedestrianlight.obj",
+  "rotationSteps": 10,
+  "translation": [
+    0.5,
+    0,
+    0.5
+  ],
+  "itemTranslation": [
+    0.5,
+    0,
+    0.5
+  ],
+  "scaling": [
+    1,
+    1,
+    1
+  ],
+  "itemScaling": [
+    1,
+    1,
+    1
+  ],
+  "states": [
+    "green",
+    "red"
+  ],
+  "itemState": "red",
+  "useBase": true,
+  "base": "basetexture"
+}
+```
+
+##### General fields
+| Field           | Default   | Description                                                                                                                                                     |
+|-----------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id              | -         | The ID of the block.<br>Shouldn't be changed later and should be unique.                                                                                        |
+| name            | -         | The name of the block<br>Can be changed later on.                                                                                                               |
+| model           | -         | The OBJ used for this block<br>Shouldn't be changed later on.                                                                                                   |
+| rotationSteps   | 10        | The steps in which the block can be rotated.<br>Optional. Allowed values: 10 - 90                                                                               |
+| useBase         | false     | The useBase attribute states if a base texture should be used.<br>Optional. Allowed values: true, false                                                         |
+| base            | -         | The base can be set to render the OBJ with the given texture ignoring any states<br>Optional. (EXPERIMENTAL)                                                    |
+| states          | [null]    | The signals field contains all groups (This can be a single lamp or a constellation of signals that need to be switched together).<br>Can be extended later on. |
+| scaling         | [1, 1, 1] | The scaling used for the block. Comes before translation.<br>Optional.                                                                                          |
+| translation     | [0, 0, 0] | The translation used for the block. Comes after scaling.<br>Optional. Shouldn't be too large. (>2)                                                              |
+| itemState       | states[0] | The states attribute can be used to specify a specific texture for the item.<br>Optional. If not set, first state from `states` will be used.                   |
+| itemScaling     | [1, 1, 1] | The item-scaling used for the item. Comes before item-translation.<br>Optional.                                                                                 |
+| itemTranslation | [0, 0, 0] | The item-translation used for the item. Comes after item-scaling.<br>Optional.                                                                                  |
+
 
 ### Contentpack complex signals (BLOCKCOMPLEXSIGNAL)
 
