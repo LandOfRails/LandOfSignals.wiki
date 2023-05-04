@@ -283,6 +283,10 @@ Files:\
 `/assets/landofsignals/`formsignal/formsignal.obj\
 `/assets/landofsignals/`formsignal/[Textures, MTL, a.s.o.]
 
+`/assets/landofsignals/`pedestrianlight/pedestrianlight.json\
+`/assets/landofsignals/`pedestrianlight/pedestrianlight.obj\
+`/assets/landofsignals/`pedestrianlight/[Textures, MTL, a.s.o.]
+
 Files and/or paths marked as `code` need to be taken over as is and can't be changed.
 
 ### Contentpack base
@@ -295,8 +299,9 @@ Files and/or paths marked as `code` need to be taken over as is and can't be cha
     "author" : "SeltixSub aka Danielxs01",
     "addonversion": "2",
     "content": {
-        "assets/landofsignals/streckenblock/streckenblock.json": "BLOCKSIGNAL",
-        "assets/landofsignals/formsignal/formsignal.json": "BLOCKSIGNAL"
+        "assets/landofsignals/streckenblock/streckenblock.json": "BLOCKCOMPLEXSIGNAL",
+        "assets/landofsignals/formsignal/formsignal.json": "BLOCKCOMPLEXSIGNAL",
+        "assets/landofsignals/pedestrianlight/pedestrianlight.json": "BLOCKSIGNAL"
     }
 }
 ```
@@ -310,7 +315,8 @@ Files and/or paths marked as `code` need to be taken over as is and can't be cha
 | content      | The content field is used for registering all your blocks. It contains paths to files with the type afterwards.<br>Can be extended later on. |
 
 content-types:
-- `BLOCKSIGNAL` Signals with different states
+- `BLOCKSIGNAL` Signals with different states (basically the same as with v1)
+- `BLOCKCOMPLEXSIGNAL` Signals with different states and groups (more complex, more features)
 - `BLOCKSIGN` Signs that have one state (text rendering will follow with another version)
 - `BLOCKSIGNALBOX` Signalboxes that have one state (can be connected to signals)
 - `BLOCKDECO` Assets that have one state
@@ -496,8 +502,11 @@ item-types:
 For example you have the following groups: "white", "white1", "yellow", "red".\
 If you added `"obj_groups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
 
+### Contentpack signals (BLOCKSIGNAL)
 
-### Contentpack signals
+TODO fill
+
+### Contentpack complex signals (BLOCKCOMPLEXSIGNAL)
 
 #### Signal 1 (Simplest - one group, no references)
 
