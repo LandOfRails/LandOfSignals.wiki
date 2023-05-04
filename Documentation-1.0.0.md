@@ -555,7 +555,7 @@ Signals: green, red
 | rotationSteps   | 10        | The steps in which the block can be rotated.<br>Optional. Allowed values: 10 - 90                                                                               |
 | useBase         | false     | The useBase attribute states if a base texture should be used.<br>Optional. Allowed values: true, false                                                         |
 | base            | -         | The base can be set to render the OBJ with the given texture ignoring any states<br>Optional. (EXPERIMENTAL)                                                    |
-| states          | [null]    | The signals field contains all groups (This can be a single lamp or a constellation of signals that need to be switched together).<br>Can be extended later on. |
+| states          | [null]    | The signals field contains all textures/states.<br>Can be extended later on.                                                                                    |
 | scaling         | [1, 1, 1] | The scaling used for the block. Comes before translation.<br>Optional.                                                                                          |
 | translation     | [0, 0, 0] | The translation used for the block. Comes after scaling.<br>Optional. Shouldn't be too large. (>2)                                                              |
 | itemState       | states[0] | The states attribute can be used to specify a specific texture for the item.<br>Optional. If not set, first state from `states` will be used.                   |
