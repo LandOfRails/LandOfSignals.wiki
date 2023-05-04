@@ -1513,14 +1513,54 @@ Be aware that "content" (previously "signalparts") now moved from being a list (
 
 ```json
 {
-
+  "id": "mysignal",
+  "name": "My Signal",
+  "model": "mycontentpack/mysignal/mysignal.obj",
+  "translation": [
+    0.77,
+    -1.2,
+    0.77
+  ],
+  "itemTranslation": [
+    0.5,
+    -1.0,
+    0.0
+  ],
+  "scaling": [
+    0.63,
+    0.63,
+    0.63
+  ],
+  "states": [
+    "off",
+    "red"
+  ]
 }
 ```
 
-**TODO** Write the documentation for signals
-
-Important. Dont forget the entries with `null` states.
+This can simply stay the same :)
 
 # FAQ
 
-Bla bla bla
+Q1)
+After upgrading to LandOfSignals 1.0.0 my signals won't render/crash my game although the contentpacks stayed exactly the same.
+
+A1)
+To improve performance, UMC uses a cache to store the textures for fast access.\
+It will store all that information beyond your session which will help start the game faster after one/a few starts.\
+It contains texture from all mods using UMC, which means it also contains the cached textures for ImmersiveRailroading as well.\
+The cache can be corrupted after the update. You can safely delete it and start the game afterwards.\
+This will force UMC to cache everything once again (from all mods including IR if installed!).\
+You can find the cache folder under `.minecraft/cache`.
+
+**Note *(1)*:** You may have to start your game multiple times if you get `OutOfMemory` Exceptions.\
+This can happen if you have a lot of contentpacks and/or high resolution textures.\
+If this occurs and the game is still running (did not close), keep it open for 5-20 minutes. UMC will usually keep caching the textures in the background.\
+To view the current status of the caching process, you can take a look at the logs/console if available.
+
+**Note *(2)*:** If you use the Technic Launcher, your launcher will automatically delete the cache folder after an update.\
+This should prevent the issue to begin with. Exception: cache-folder is included in the modpack.
+
+---
+
+TODO Fill with more questions once there are any.
