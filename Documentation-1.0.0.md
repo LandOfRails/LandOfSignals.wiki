@@ -111,7 +111,7 @@ This will be changed in the future by adding the possibility of customizing hitb
 
 ## Signal prioritization
 
-![Image of the signal prioritization GUI](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/feature/issue-69-100-bugfixing-testing-and-documentation/docs/assets/1.0.0/signal_prioritization.png)
+![Image of the signal prioritization GUI](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/develop/docs/assets/1.0.0/signal_prioritization.png)
 
 **Current situation**
 
@@ -133,7 +133,7 @@ This can/has to be done for each signal.
 
 **Usage**
 
-![Image of the signal prioritization GUI with scrollable index](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/feature/issue-69-100-bugfixing-testing-and-documentation/docs/assets/1.0.0/signal_prioritization_large_index.png)
+![Image of the signal prioritization GUI with scrollable index](https://raw.githubusercontent.com/LandOfRails/LandOfSignals/develop/docs/assets/1.0.0/signal_prioritization_large_index.png)
 
 Usage is quite simple:
 
