@@ -386,6 +386,8 @@ content-types:
 |-------|---------|----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
 
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
+
 #### OBJ fields
 
 | Field      | Default | Description                                                                                                            |
@@ -477,6 +479,8 @@ This feature may change in the future as well. (According to the functions avail
 | Field | Default | Description                                                                                  |
 |-------|---------|----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
+
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
 
 #### OBJ fields
 
@@ -791,6 +795,8 @@ There needs to be atleast one group!
 |-------|---------|----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
 
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
+
 OBJ fields can be found under "Model field"
 "Model field" equals "Base field"
 
@@ -828,6 +834,8 @@ OBJ fields can be found under "Model field"
 | Field | Default | Description                                                                                   |
 |-------|---------|-----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The state field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
+
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
 
 ##### OBJ fields
 
@@ -1004,6 +1012,8 @@ item-types:
 |-------|---------|----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
 
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
+
 OBJ fields can be found under "Model field"
 "Model field" equals "Base field"
 
@@ -1041,6 +1051,8 @@ OBJ fields can be found under "Model field"
 | Field | Default | Description                                                                                   |
 |-------|---------|-----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The state field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
+
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
 
 ##### OBJ fields
 
@@ -1380,6 +1392,8 @@ item-types:
 |-------|---------|----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The base field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
 
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
+
 OBJ fields can be found under "Model field"
 "Model field" equals "Base field"
 
@@ -1417,6 +1431,8 @@ OBJ fields can be found under "Model field"
 | Field | Default | Description                                                                                   |
 |-------|---------|-----------------------------------------------------------------------------------------------|
 | "OBJ" | -       | The state field must contain atleast one "OBJ" path. Same OBJ can be inserted multiple times. |
+
+> ***( i )* The path needs to contain everything after `assets/landofsignals/`**
 
 ##### OBJ fields
 
