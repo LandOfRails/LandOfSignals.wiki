@@ -331,9 +331,7 @@ content-types:
   "base": {
     "mydecoblock/decoblock.obj": [
       {
-        "textures": [
-          "white"
-        ],
+        "textures": "white",
         "obj_groups": [],
         "item": {
           "DEFAULT": {
@@ -419,9 +417,7 @@ If you added `"obj_groups": ["white"]`, the renderer would render the group "whi
   "base": {
     "mysign/mysign.obj": [
       {
-        "textures": [
-          "text_de"
-        ],
+        "textures": "text_de",
         "obj_groups": [],
         "item": {
           "DEFAULT": {
@@ -582,9 +578,7 @@ Signals: off (Name: "Off"), white (Name: "White"), red (Name: "Red")
   "base": {
     "singlelampsignal/singlelampsignalbase.obj": [
       {
-        "textures": [
-          "base"
-        ],
+        "textures": "base",
         "obj_groups": [],
         "item": {
           "DEFAULT": {
@@ -634,9 +628,7 @@ Signals: off (Name: "Off"), white (Name: "White"), red (Name: "Red")
           "models": {
             "singlelampsignal/singlelampsignal.obj": [
               {
-                "textures": [
-                  "off"
-                ],
+                "textures": "off",
                 "obj_groups": [],
                 "item": {
                   "DEFAULT": {
@@ -683,9 +675,7 @@ Signals: off (Name: "Off"), white (Name: "White"), red (Name: "Red")
           "models": {
             "singlelampsignal/singlelampsignal.obj": [
               {
-                "textures": [
-                  "white"
-                ],
+                "textures": "white",
                 "obj_groups": [],
                 "item": {
                   "DEFAULT": {
@@ -732,9 +722,7 @@ Signals: off (Name: "Off"), white (Name: "White"), red (Name: "Red")
           "models": {
             "singlelampsignal/singlelampsignal.obj": [
               {
-                "textures": [
-                  "red"
-                ],
+                "textures": "red",
                 "obj_groups": [],
                 "item": {
                   "DEFAULT": {
@@ -914,9 +902,7 @@ Containing only one group but references.
   "base": {
     "singlelampsignal/singlelampsignalbase.obj": [
       {
-        "textures": [
-          "base"
-        ],
+        "textures": "base",
         "obj_groups": [],
         "itemRefs": {
           "DEFAULT": "defaultItem"
@@ -934,9 +920,7 @@ Containing only one group but references.
           "models": {
             "singlelampsignal/singlelampsignal.obj": [
               {
-                "textures": [
-                  "off"
-                ],
+                "textures": "off",
                 "obj_groups": [],
                 "itemRefs": {
                   "DEFAULT": "defaultItem"
@@ -951,9 +935,7 @@ Containing only one group but references.
           "models": {
             "singlelampsignal/singlelampsignal.obj": [
               {
-                "textures": [
-                  "white"
-                ],
+                "textures": "white",
                 "obj_groups": [],
                 "itemRefs": {
                   "DEFAULT": "defaultItem"
@@ -968,9 +950,7 @@ Containing only one group but references.
           "models": {
             "singlelampsignal/singlelampsignal.obj": [
               {
-                "textures": [
-                  "red"
-                ],
+                "textures": "red",
                 "obj_groups": [],
                 "itemRefs": {
                   "DEFAULT": "defaultItem"
@@ -1135,7 +1115,6 @@ Containing multiple groups and references.
   "base": {
     "streckenblock/streckenblock.obj": [
       {
-        "textures": [],
         "obj_groups": [
           "generalCube"
         ],
@@ -1155,7 +1134,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "topLeftBlack"
                 ],
@@ -1172,7 +1150,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "topLeftWhite"
                 ],
@@ -1189,7 +1166,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "topLeftRed"
                 ],
@@ -1211,7 +1187,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "topRightBlack"
                 ],
@@ -1228,7 +1203,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "topRightWhite"
                 ],
@@ -1245,7 +1219,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "topRightRed"
                 ],
@@ -1267,7 +1240,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "bottomLeftBlack"
                 ],
@@ -1284,7 +1256,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "bottomLeftWhite"
                 ],
@@ -1301,7 +1272,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "bottomLeftRed"
                 ],
@@ -1323,7 +1293,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "bottomRightBlack"
                 ],
@@ -1340,7 +1309,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "bottomRightWhite"
                 ],
@@ -1357,7 +1325,6 @@ Containing multiple groups and references.
           "models": {
             "streckenblock/streckenblock.obj": [
               {
-                "textures": [],
                 "obj_groups": [
                   "bottomRightRed"
                 ],
