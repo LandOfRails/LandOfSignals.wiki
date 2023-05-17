@@ -367,7 +367,7 @@ content-types:
         }
       }
     ]
-  },
+  }
 }
 ```
 
@@ -455,7 +455,7 @@ If you added `"obj_groups": ["white"]`, the renderer would render the group "whi
         }
       }
     ]
-  },
+  }
 }
 ```
 
