@@ -340,7 +340,11 @@ content-types:
               0,
               0.5
             ],
-            "rotation": [],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
             "scaling": [
               0.5,
               0.5,
