@@ -150,12 +150,11 @@ item-types:
 For example you have the following groups: "white", "white1", "yellow", "red".\
 If you added `"obj_groups": ["white"]`, the renderer would render the group "white" and "white1" as they start with this entry.
 
-### Contentpack signalboxes and deco
-
+### Contentpack levers
 ```json
 {
-  "id": "my-deco-block",
-  "name": "My Decoblock",
+  "id": "my-signallever",
+  "name": "My Signallever",
   "rotationSteps": 90,
   "inactive": {
     "signallever/signallever.obj": [
