@@ -43,10 +43,6 @@ Important note: Old contentpacks will be converted to the new system. This is on
 The contentpacksystem supports the addition of Signals, Signalboxes, Signs and Assets (Deco).
 Whats also possible now, is the addition of custom items for your blocks (OBJ/textures/scaling/etc.).
 
-## Converting v1 to v2 contenpacks
-
-**INFO** See down below.
-
 # LandOfSignals
 
 ## Signs
