@@ -1,1 +1,1 @@
-Latest Documentation: [1.3.x](https://github.com/LandOfRails/LandOfSignals/wiki/(93)-Documentation-1.3.0)
+Latest Documentation: [1.3.x](https://github.com/LandOfRails/LandOfSignals/wiki/(93)-Documentation-1.3.1)
