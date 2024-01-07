@@ -1,5 +1,12 @@
 # What's new?
 
+# 1.3.1
+
+We fixed:
+ - [[#143]](https://github.com/LandOfRails/LandOfSignals/issues/143) Manipulator does not work in Multiplayer (NullPointer client-side)
+
+# 1.3.0
+
 We have officially released LandOfSignals 1.3.0 supporting the new UMC 1.2.0 version.
  - [[#140]](https://github.com/LandOfRails/LandOfSignals/issues/140) Preparations for official release supporting UMC 1.2
 
