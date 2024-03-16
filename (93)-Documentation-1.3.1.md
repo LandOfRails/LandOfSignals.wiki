@@ -21,3 +21,18 @@ We removed:
 No changes were made since '1.2.x':
 
 [Contentpacks 1.2.x](https://github.com/LandOfRails/LandOfSignals/wiki/(95)-Contentpacks-1.2.0)
+
+# Signal prioritization
+
+## Static signals
+
+![2024-03-16_15 15 04](https://github.com/LandOfRails/LandOfSignals/assets/60752432/26b63e84-22fd-4bff-9d13-c8b16c682b9b)
+![2024-03-16_15 15 09](https://github.com/LandOfRails/LandOfSignals/assets/60752432/0dc15ad6-f40d-4be3-bef1-5e3a8fef2ed4)
+![2024-03-16_15 15 20](https://github.com/LandOfRails/LandOfSignals/assets/60752432/28827145-6abe-4250-8873-36c818ebdc15)
+![2024-03-16_15 15 23](https://github.com/LandOfRails/LandOfSignals/assets/60752432/62b8ef4a-5d75-4efe-ba69-ba2ddec68a27)
+
+# Signals with one signalbox
+
+# Signals with multiple signalboxes
+
+
