@@ -23,6 +23,7 @@ Flares can be added to signals, signs and assets with the following syntax:
 | pitch         | 0       | The pitch of the flare.<br>Not implemented yet.                                                                                                                                            |
 | offset        | -       | The offset from the center of the signal. Should be above 0 and below 1<br>Required. See example below.                                                                                    |
 | alwaysOn      | false   | Should the flare always be active. Useful for signs and assets.<br>Optional. Allowed values: `true`, `false`                                                                               |
+| texture       | Desc -> | A custom texture can be provided.<br>Optional. [Default flare image] will be used if left empty.                                                                                           |
 | states        | -       | The states on which the flare should be active. If "alwaysOn" is active the states can be `[]`.<br>Required. See examples below.                                                           |
 
 
@@ -49,6 +50,7 @@ Example:
             "pitch": 0,
             "offset": 0.019,
             "alwaysOn": false,
+            "texture": "textures/light/custom_flare_image.png",
             "states": [ "red", "yellow_red" ]
         },{
             "id": "ml",
@@ -70,3 +72,6 @@ Example:
     ]    
 }
 ```
+
+
+[Default flare image]: https://github.com/LandOfRails/LandOfSignals/blob/feature/issue-133-testbuild-add-support-for-flareslighting/src/main/resources/assets/landofsignals/textures/light/light.png
