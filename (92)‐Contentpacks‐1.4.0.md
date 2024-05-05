@@ -15,16 +15,18 @@ Flares can be added to signals, signs and assets with the following syntax:
 
 
 #### Flare fields
-| Field         | Default | Description                                                                                                                                                                                |
-|---------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| id            | -       | The ID uses the names of the OBJ groups (can either be exact or start with).<br>Required.                                                                                                  |
-| color         | #FFFFFF | The color of the flare. Either in HEX with (`0x` or `#`) or RGB (`,` or `;` or `:` or `-`).<br>Examples: #123DEF / 0xFFAA00 / 33,66,99 / 80;160;240 / 010:020:030 / 0-050-230<br>Optional. |
-| rotation      | -       | The rotation of the flare to face the same direction as the signal.<br>Required. Allowed values: 0 - 360                                                                                   |
-| pitch         | 0       | The pitch of the flare.<br>Not implemented yet.                                                                                                                                            |
-| offset        | -       | The offset from the center of the signal. Should be above 0 and below 1<br>Required. See example below.                                                                                    |
-| alwaysOn      | false   | Should the flare always be active. Useful for signs and assets.<br>Optional. Allowed values: `true`, `false`                                                                               |
-| texture       | Desc -> | A custom texture can be provided.<br>Optional. [Default flare image] will be used if left empty.                                                                                           |
-| states        | -       | The states on which the flare should be active. If "alwaysOn" is active the states can be `[]`.<br>Required. See examples below.                                                           |
+
+| Field             | Default | Description                                                                                                                                                                                |
+|-------------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| id                | -       | The ID uses the names of the OBJ groups (can either be exact or start with).<br>Required.                                                                                                  |
+| color             | #FFFFFF | The color of the flare. Either in HEX with (`0x` or `#`) or RGB (`,` or `;` or `:` or `-`).<br>Examples: #123DEF / 0xFFAA00 / 33,66,99 / 80;160;240 / 010:020:030 / 0-050-230<br>Optional. |
+| rotation          | -       | The rotation of the flare to face the same direction as the signal.<br>Required. Allowed values: 0 - 360                                                                                   |
+| pitch             | 0       | The pitch of the flare.<br>Not implemented yet.                                                                                                                                            |
+| offset            | -       | The offset from the center of the signal. Should be above 0 and below 1<br>Required. See example below.                                                                                    |
+| alwaysOn          | false   | Should the flare always be active. Useful for signs and assets.<br>Optional. Allowed values: `true`, `false`                                                                               |
+| texture           | Desc -> | A custom texture can be provided.<br>Optional. [Default flare image] will be used if left empty.                                                                                           |
+| states            | -       | The states on which the flare should be active. If "alwaysOn" is active the states can be `[]`.<br>Required. See examples below.                                                           |
+| scaleWithDistance | true | Should the flare scale up with distance of the player?<br>Optional. Allowed values: `true`, `false`                                                                                       |
 
 
 Example:
